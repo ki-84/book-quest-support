@@ -1,0 +1,39 @@
+name: 不具合報告・使い方のお問い合わせ
+description: Book Quest の不具合、演出や表示の違和感、操作方法などについて相談する
+title: "[サポート] "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **送信前のご注意**：このフォームの投稿内容と添付画像は GitHub 上で公開されます。氏名・メールアドレス・電話番号などの個人情報は記載しないでください。
+  - type: dropdown
+    id: volume
+    attributes:
+      label: 対象の作品（任意）
+      options:
+        - 書庫・アプリ全体
+        - 第1巻 フランケンシュタイン
+        - 第2巻 星の王子さま
+        - 第3巻 タイム・マシン
+        - 第4巻 R.U.R.〈ロボット〉
+        - 第5巻 不思議の国のアリス
+        - 第6巻 海底二万里
+        - 図鑑・原作の書アーカイブ
+  - type: textarea
+    id: details
+    attributes:
+      label: お困りの内容
+      placeholder: どの章・どの場面で何が起きたか、できるだけ具体的にご記入ください。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: ご利用の端末・iOSバージョン（任意）
+      placeholder: 例：iPhone 15 / iOS 18.4
+  - type: input
+    id: app_version
+    attributes:
+      label: アプリのバージョン（任意）
+      placeholder: 例：1.0.0
