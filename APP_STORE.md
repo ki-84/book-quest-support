@@ -1,5 +1,11 @@
 # App Store Connect 申請設定メモ（Book Quest）
 
+- **App Store Connect App ID**：`6850170610`
+- **Bundle ID**：`dev.bookquest.app`
+- **アプリ名**：`Book Quest - 16bit名作RPG`
+- **App Store 製品URL（承認後に公開）**：https://apps.apple.com/jp/app/id6850170610
+- **提出状況**：`1.0.0`（Build `1`）を 2026-12-21 19:54 JST に審査提出済み（`WAITING_FOR_REVIEW` / `AFTER_APPROVAL` 承認後自動公開）
+
 | 項目 | 設定URL |
 | --- | --- |
 | マーケティングURL（日本語） | https://ki-84.github.io/book-quest-support/ |
